@@ -1,0 +1,37 @@
+# ── SECRETS ────────────────────────────────────────────────────────────────
+.env
+
+# ── CLAUDE CODE ────────────────────────────────────────────────────────────
+.claude/
+
+# ── PYTHON ─────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# ── LOGS (keep folder skeleton via .gitkeep) ────────────────────────────────
+logs/*.json
+logs/*.log
+logs/*.csv
+!logs/.gitkeep
+
+# ── KNOWLEDGE BASE (keep folder skeleton via .gitkeep) ──────────────────────
+knowledge/*.pdf
+knowledge/chromadb/
+!knowledge/.gitkeep
+
+# ── OS ──────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── EDITORS ─────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
